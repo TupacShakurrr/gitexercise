@@ -1,1 +1,2 @@
 this is git exercise
+this line is in master
